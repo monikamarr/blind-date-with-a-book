@@ -1,0 +1,335 @@
+[
+  {
+    "id": "45",
+    "title": "Anne of Green Gables",
+    "author": "L. M. Montgomery",
+    "mood": "Cozy",
+    "tags": "small town, found family, friendship",
+    "hint": "A redheaded orphan talks her way into a quiet farmhouse and finds a rival at school. Expect orchard walks, embarrassing mistakes and a fierce wish to belong."
+  },
+  {
+    "id": "113",
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "mood": "Cozy",
+    "tags": "spring, healing, friendship",
+    "hint": "A lonely child on a Yorkshire estate goes looking for a locked door. Muddy hands, new friends and the slow work of bringing a neglected place back to life."
+  },
+  {
+    "id": "289",
+    "title": "The Wind in the Willows",
+    "author": "Kenneth Grahame",
+    "mood": "Cozy",
+    "tags": "riverside, friendship, whimsical",
+    "hint": "Leave spring cleaning behind for a boat ride, a picnic and a friend with an alarming fondness for motorcars. A gentle escape into the English countryside."
+  },
+  {
+    "id": "514",
+    "title": "Little Women",
+    "author": "Louisa May Alcott",
+    "mood": "Bittersweet",
+    "tags": "sisters, growing up, family",
+    "hint": "Four sisters stage plays, earn money and test the limits of home during wartime. Cozy winter scenes sit alongside ambition, heartbreak and loss."
+  },
+  {
+    "id": "16389",
+    "title": "The Enchanted April",
+    "author": "Elizabeth von Arnim",
+    "mood": "Cozy",
+    "tags": "Italy, second chances, friendship",
+    "hint": "Four strangers rent a castle on the Italian coast. A month of wisteria, sea air and unexpected company offers a break from lonely marriages and rainy London."
+  },
+  {
+    "id": "105",
+    "title": "Persuasion",
+    "author": "Jane Austen",
+    "mood": "Romantic",
+    "tags": "second chances, longing, seaside",
+    "hint": "Years after giving up an engagement, a woman meets the man she loved again. A quiet slow burn full of missed signals and everything left unsaid."
+  },
+  {
+    "id": "1342",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "mood": "Romantic",
+    "tags": "witty, rivals to lovers, slow burn",
+    "hint": "A disastrous first impression follows two sharp minds from village dances to grand country houses. Family meddling and deliciously dry social comedy abound."
+  },
+  {
+    "id": "158",
+    "title": "Emma",
+    "author": "Jane Austen",
+    "mood": "Romantic",
+    "tags": "small town, matchmaking, comedy",
+    "hint": "A clever young woman is certain she knows whom everyone should marry. The village offers very few places to hide when her plans go sideways."
+  },
+  {
+    "id": "161",
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "mood": "Romantic",
+    "tags": "sisters, heartbreak, countryside",
+    "hint": "Two sisters lose their home and face uncertain courtships. One wears her heart on her sleeve while the other tries to hold the family together."
+  },
+  {
+    "id": "2641",
+    "title": "A Room with a View",
+    "author": "E. M. Forster",
+    "mood": "Romantic",
+    "tags": "Italy, self discovery, travel",
+    "hint": "A dispute over a hotel room in Florence brings a sheltered traveler into unexpected company. Back in England, a perfectly respectable future begins to feel cramped."
+  },
+  {
+    "id": "4276",
+    "title": "North and South",
+    "author": "Elizabeth Gaskell",
+    "mood": "Romantic",
+    "tags": "class conflict, slow burn, rivals",
+    "hint": "A move to a smoky industrial town pits a minister’s daughter against a mill owner. A labor dispute tests their convictions and their growing attraction."
+  },
+  {
+    "id": "1260",
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "mood": "Gothic",
+    "tags": "romance, secret, independence",
+    "hint": "An orphan becomes a governess at a remote estate. A strange laugh interrupts the stillness upstairs, and a difficult love tests her independence."
+  },
+  {
+    "id": "768",
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "mood": "Gothic",
+    "tags": "obsession, revenge, tragic love",
+    "hint": "An old house on the windswept moors keeps the history of a destructive attachment. Dark, emotionally devastating and tangled across generations."
+  },
+  {
+    "id": "345",
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "mood": "Gothic",
+    "tags": "horror, letters, supernatural",
+    "hint": "A business trip to a remote castle turns sinister. Diaries, telegrams and letters assemble a race against something that travels by night."
+  },
+  {
+    "id": "209",
+    "title": "The Turn of the Screw",
+    "author": "Henry James",
+    "mood": "Gothic",
+    "tags": "ghosts, psychological, ambiguous",
+    "hint": "A governess sees strange figures around an isolated country house. Two children know more than they say, and every detail invites a second interpretation."
+  },
+  {
+    "id": "84",
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "mood": "Gothic",
+    "tags": "science, loneliness, tragedy",
+    "hint": "A young scientist succeeds at an impossible experiment and recoils from the result. A haunting story about creation, rejection and the cost of being alone."
+  },
+  {
+    "id": "174",
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "mood": "Gothic",
+    "tags": "art, vanity, corruption",
+    "hint": "A beautiful young Londoner wishes he could keep his youth forever. Glittering dinner conversation gives way to a disturbing secret behind a locked door."
+  },
+  {
+    "id": "863",
+    "title": "The Mysterious Affair at Styles",
+    "author": "Agatha Christie",
+    "mood": "Mystery",
+    "tags": "country house, puzzle, murder",
+    "hint": "A wealthy woman dies at an English estate. A meticulous detective sorts through family grievances and a particularly puzzling cup of coffee."
+  },
+  {
+    "id": "2852",
+    "title": "The Hound of the Baskervilles",
+    "author": "Arthur Conan Doyle",
+    "mood": "Mystery",
+    "tags": "foggy moors, gothic, detective",
+    "hint": "A family legend stalks a lonely stretch of moorland. A skeptical investigator must weigh footprints and whispered warnings against a seemingly supernatural threat."
+  },
+  {
+    "id": "1661",
+    "title": "The Adventures of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "mood": "Mystery",
+    "tags": "short stories, London, detective",
+    "hint": "Visitors bring peculiar problems to a London sitting room. A collection of clever cases for evenings when you want a whole puzzle in one sitting."
+  },
+  {
+    "id": "204",
+    "title": "The Innocence of Father Brown",
+    "author": "G. K. Chesterton",
+    "mood": "Mystery",
+    "tags": "short stories, crime, intuition",
+    "hint": "A mild clergyman with a battered umbrella understands criminals unusually well. Twelve compact puzzles about motives and misleading appearances."
+  },
+  {
+    "id": "1155",
+    "title": "The Secret Adversary",
+    "author": "Agatha Christie",
+    "mood": "Mystery",
+    "tags": "espionage, banter, fast paced",
+    "hint": "Two cash-strapped friends advertise themselves for adventure and land in a conspiracy involving a missing woman and a secret treaty."
+  },
+  {
+    "id": "1184",
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "mood": "Adventure",
+    "tags": "betrayal, revenge, epic",
+    "hint": "A young sailor is betrayed just as his future looks brightest. Settle in for a long, intricately plotted tale of imprisonment, reinvention and payback."
+  },
+  {
+    "id": "120",
+    "title": "Treasure Island",
+    "author": "Robert Louis Stevenson",
+    "mood": "Adventure",
+    "tags": "pirates, voyage, suspense",
+    "hint": "A mysterious guest arrives at a seaside inn. A map sends a boy to sea among sailors whose loyalties are dangerously difficult to read."
+  },
+  {
+    "id": "103",
+    "title": "Around the World in Eighty Days",
+    "author": "Jules Verne",
+    "mood": "Adventure",
+    "tags": "travel, race, humor",
+    "hint": "A precise gentleman makes an outrageous wager. Trains, steamships and a very resourceful valet carry him across continents against a ticking clock."
+  },
+  {
+    "id": "164",
+    "title": "Twenty Thousand Leagues under the Sea",
+    "author": "Jules Verne",
+    "mood": "Adventure",
+    "tags": "ocean, science fiction, exploration",
+    "hint": "A hunt for a mysterious sea creature leads to a hidden world beneath the waves and the company of a brilliant, secretive captain."
+  },
+  {
+    "id": "35",
+    "title": "The Time Machine",
+    "author": "H. G. Wells",
+    "mood": "Strange",
+    "tags": "science fiction, future, dystopia",
+    "hint": "An inventor travels far into the future and finds a beautiful, unsettling society. A question about who does the work becomes a matter of survival."
+  },
+  {
+    "id": "36",
+    "title": "The War of the Worlds",
+    "author": "H. G. Wells",
+    "mood": "Strange",
+    "tags": "aliens, survival, suspense",
+    "hint": "An object lands outside London. The familiar landscape of suburban England becomes a frightening test of human survival against an invading intelligence."
+  },
+  {
+    "id": "11",
+    "title": "Alice’s Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "mood": "Strange",
+    "tags": "fantasy, absurd, whimsical",
+    "hint": "A curious child enters a world where size changes without warning and conversations obey peculiar rules. A short, playful dream full of word games."
+  },
+  {
+    "id": "55",
+    "title": "The Wonderful Wizard of Oz",
+    "author": "L. Frank Baum",
+    "mood": "Strange",
+    "tags": "fantasy, friendship, journey",
+    "hint": "A storm carries a girl far from home. Three unlikely companions join her on a colorful road in search of the things they think they lack."
+  },
+  {
+    "id": "64317",
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "mood": "Bittersweet",
+    "tags": "New York, lost love, ambition",
+    "hint": "A newcomer watches lavish summer parties across the lawns of Long Island. Behind the champagne lies a desperate wish to recover the past."
+  },
+  {
+    "id": "145",
+    "title": "Middlemarch",
+    "author": "George Eliot",
+    "mood": "Bittersweet",
+    "tags": "small town, marriage, ambition",
+    "hint": "A young idealist longs to do something meaningful. Her choices ripple through a provincial town full of complicated friendships, difficult marriages and private regrets."
+  },
+  {
+    "id": "110",
+    "title": "Tess of the d’Urbervilles",
+    "author": "Thomas Hardy",
+    "mood": "Bittersweet",
+    "tags": "tragedy, injustice, countryside",
+    "hint": "A young woman’s family discovers a connection to an ancient name. A devastating rural tragedy about poverty, sexual violence and social judgment."
+  },
+  {
+    "id": "2500",
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "mood": "Reflective",
+    "tags": "meaning, spirituality, inner peace",
+    "hint": "A young seeker leaves home to understand life for himself. Wandering, wealth and a quiet river shape a short meditation on desire and contentment."
+  },
+  {
+    "id": "160",
+    "title": "The Awakening",
+    "author": "Kate Chopin",
+    "mood": "Reflective",
+    "tags": "independence, marriage, seaside",
+    "hint": "A summer on the Louisiana coast awakens a married woman’s desire for a different life. An intimate, haunting study of freedom and social expectations."
+  },
+  {
+    "id": "32",
+    "title": "Herland",
+    "author": "Charlotte Perkins Gilman",
+    "mood": "Reflective",
+    "tags": "utopia, society, speculative fiction",
+    "hint": "Three travelers encounter an isolated society run entirely by women. Their assumptions about education, work and family become the subject of a curious social experiment."
+  },
+  {
+    "id": "new0",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "year": 2020,
+    "tags": "regret, second chances, parallel lives",
+    "hint": "A woman in despair finds a library of lives she might have lived. A reflective fantasy about measuring yourself against imagined versions of success. Themes include depression and suicide.",
+    "mood": "Reflective"
+  },
+  {
+    "id": "new1",
+    "title": "What You Are Looking For Is in the Library",
+    "author": "Michiko Aoyama",
+    "year": 2020,
+    "tags": "career change, belonging, Japanese fiction",
+    "hint": "Five people in Tokyo feel stuck at work or at home. An unexpected reading suggestion from a librarian helps each imagine a different next step. Gentle, hopeful stories about starting over.",
+    "mood": "Reflective"
+  },
+  {
+    "id": "new2",
+    "title": "Convenience Store Woman",
+    "author": "Sayaka Murata",
+    "year": 2016,
+    "tags": "social pressure, identity, Japanese fiction",
+    "hint": "A Tokyo shop worker likes the rhythm of her job. Friends and relatives want her to catch up with their ideas of career success and marriage. A short, dry comedy about fitting in.",
+    "mood": "Reflective"
+  },
+  {
+    "id": "new3",
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "year": 1988,
+    "tags": "purpose, courage, travel",
+    "hint": "A shepherd leaves familiar pastures to follow a recurring dream. A fable for anyone weighing the comfort of routine against a risky new direction.",
+    "mood": "Reflective"
+  },
+  {
+    "id": "new4",
+    "title": "The Remains of the Day",
+    "author": "Kazuo Ishiguro",
+    "year": 1989,
+    "tags": "regret, career, missed chances",
+    "hint": "On a rare road trip, an English butler looks back on the demands of a life built around work. Quiet and bittersweet, with a question about the personal cost of professional pride.",
+    "mood": "Reflective"
+  }
+]
